@@ -1,0 +1,52 @@
+{
+  "id": "./",
+  "name": "SkibidiFitness",
+  "short_name": "SkibidiFit",
+  "description": "Tu progreso de peso, composición corporal y entrenamientos. Fuerza, cardio, objetivos, fotos y báscula, todo privado y en tu dispositivo.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#f1eee4",
+  "theme_color": "#14160f",
+  "categories": ["fitness", "health", "lifestyle", "sports"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nuevo entrenamiento",
+      "short_name": "Entrenar",
+      "description": "Abre tu diario de entrenamiento",
+      "url": "./#/entrenamiento",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Añadir medida",
+      "short_name": "Medida",
+      "description": "Abre tu perfil y tus medidas",
+      "url": "./#/perfil/medidas",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
